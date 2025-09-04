@@ -1,0 +1,5 @@
+Model,Time To First Token (Ms) - Mean,Time To First Token (Ms) - Std Dev,Prefill Speed (Tps) - Mean,Prefill Speed (Tps) - Std Dev,Decode Speed (Tps) - Mean,Decode Speed (Tps) - Std Dev,Total Latency (Ms) - Mean,Total Latency (Ms) - Std Dev,Total Tokens - Mean,Total Tokens - Std Dev
+Gemma,612.53,619.95,84.52,34.94,9.94,0.78,37385.66,19453.07,435.59,193.97
+Llama,731.84,463.25,181.27,24.99,16.63,1.2,12260.27,8553.64,327.98,148.54
+Phi3,507.11,562.88,108.92,48.2,12.88,0.91,28900.91,19867.25,435.81,290.41
+Qwen,591.92,618.55,86.89,36.73,11.56,0.65,40571.35,11353.81,524.24,151.02
