@@ -1,6 +1,6 @@
 # Model Performance Analysis
 
-This repository contains performance analysis and benchmarking results for four language models: Gemma, Llama, Phi3, and Qwen. Each model was run on a prompt bank of 1000 prompts sampled randomly from LMSys-Chat. Swift code available in https://github.com/singhh5050/llama.swiftui. Runs as a submodule in /examples of https://github.com/ggml-org/llama.cpp
+This repository contains performance analysis and benchmarking results for four language models: Gemma 3n, Llama 3.2, Phi3, and Qwen3. I used the Instruct model for each at a quantization level of Q4_K_M. Each model was run on a prompt bank of 1000 prompts sampled randomly from LMSys-Chat. Swift code available in https://github.com/singhh5050/llama.swiftui. Runs as a submodule in /examples of https://github.com/ggml-org/llama.cpp
 
 ## Summary Results
 
